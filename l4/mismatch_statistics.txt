@@ -1,0 +1,7 @@
+--- Mismatch Statistics ---
+Total Discrepancies Found: 23610
+
+#Mismatches for Source Code files: 16604
+#Mismatches for Test Code files: 6003
+#Mismatches for README files: 938
+#Mismatches for LICENSE files: 65
